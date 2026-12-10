@@ -11,7 +11,8 @@
     "https://*.character.ai/*"
   ],
   "action": {
-    "default_title": "Memory Hub"
+    "default_title": "Memory Hub",
+    "default_popup": "popup/popup.html"
   },
   "options_page": "options/options.html",
   "content_scripts": [
