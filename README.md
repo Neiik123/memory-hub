@@ -2,11 +2,12 @@
 
 A Character.AI memory companion extension.
 
-## Releases
-- [v_0.2.0 — Memory library, presets, settings and diagnostics](v_0.2.0/README.md)
+## Versions
+- [v_0.3.0 — Full dashboard and toolbar quick menu](v_0.3.0/README.md)
+- [v_0.2.0 — Local memory library, presets and settings](v_0.2.0/README.md)
 - [v_0.1.0 — Initial foundation](v_0.1.0/README.md)
 
-Each version lives in its own folder. Older release folders are preserved and later versions are added separately.
+Older versions are kept in separate folders.
 
-## Current development status
-v0.2.0 adds local memory and preset management. Native Character.AI memory/pin integration, verified CAI Tools Custom Chat extraction, message injection, automatic recall and automatic correction remain under development and are not represented as working features yet.
+## Important
+v0.3.0 introduces the dashboard architecture and section layout. Native Character.AI Memory Box and pin operations, message sending, and full Custom Chat parity are not yet enabled. See each version's README for exact status.
