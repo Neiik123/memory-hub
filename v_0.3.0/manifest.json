@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "Memory Hub for Character.AI",
+  "version": "0.3.0",
+  "description": "Full dashboard and quick toolbar menu for Character.AI memory workflows.",
+  "permissions": [
+    "storage",
+    "tabs"
+  ],
+  "host_permissions": [
+    "https://character.ai/*",
+    "https://*.character.ai/*",
+    "https://neo.character.ai/*"
+  ],
+  "action": {
+    "default_title": "Memory Hub",
+    "default_popup": "popup/popup.html"
+  },
+  "options_page": "dashboard/index.html",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://character.ai/*",
+        "https://*.character.ai/*"
+      ],
+      "js": [
+        "content/bridge.js"
+      ],
+      "run_at": "document_start"
+    }
+  ]
+}
