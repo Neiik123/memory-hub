@@ -1,0 +1,2 @@
+// Memory Hub v0.3.0: non-invasive page detector. No tokens or chat content are collected.
+(()=>{if(window.__mhBridge030)return;window.__mhBridge030=true;const report=()=>{try{chrome.runtime.sendMessage({type:"MH_PAGE_STATUS",payload:{url:location.href,chat:location.pathname.includes("/chat/"),title:document.title}})}catch(_){}};report();new MutationObserver(()=>{if(location.href!==window.__mhLastUrl){window.__mhLastUrl=location.href;report()}}).observe(document,{subtree:true,childList:true});})();
