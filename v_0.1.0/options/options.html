@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Memory Hub Settings</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <main class="wrap">
+    <header><div class="eyebrow">MEMORY HUB</div><h1>Settings</h1><p>Configure how Memory Hub works alongside Character.AI.</p></header>
+    <section class="panel">
+      <h2>Chat interface</h2>
+      <p class="hint">Choose which chat surface Memory Hub should observe.</p>
+      <div class="segmented" role="group" aria-label="Chat interface">
+        <button type="button" data-interface="main" aria-pressed="true">Main Character AI Interface</button>
+        <button type="button" data-interface="custom" aria-pressed="false">Custom Interface</button>
+      </div>
+      <p class="hint">Custom Interface is intended for the original CAI Tools Custom Chat. The adapter will show its detection status in Diagnostics.</p>
+    </section>
+    <section class="panel">
+      <h2>Message Memory</h2>
+      <label class="switch-row"><span><strong>Allow Message Memory communication</strong><small>When enabled, future releases may insert your saved memory into outgoing messages. Turning this off does not delete saved memories.</small></span><input id="messageMemory" type="checkbox"></label>
+    </section>
+    <section class="panel">
+      <h2>Diagnostics</h2>
+      <p class="hint">Local technical events and adapter status.</p>
+      <div id="diagnosticStatus" class="status">Loading status…</div>
+      <button id="clearLog" class="secondary" type="button">Clear activity log</button>
+    </section>
+    <footer>Memory Hub v0.1.0 · Settings are stored in this browser.</footer>
+  </main>
+  <script src="options.js"></script>
+</body>
+</html>
